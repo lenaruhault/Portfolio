@@ -1,44 +1,35 @@
-# vCard - Personal portfolio
+*Léna Ruhault – Portfolio*
 
-![GitHub repo size](https://img.shields.io/github/repo-size/codewithsadee/vcard-personal-portfolio)
-![GitHub stars](https://img.shields.io/github/stars/codewithsadee/vcard-personal-portfolio?style=social)
-![GitHub forks](https://img.shields.io/github/forks/codewithsadee/vcard-personal-portfolio?style=social)
-[![Twitter Follow](https://img.shields.io/twitter/follow/codewithsadee_?style=social)](https://twitter.com/intent/follow?screen_name=codewithsadee_)
-[![YouTube Video Views](https://img.shields.io/youtube/views/SoxmIlgf2zM?style=social)](https://youtu.be/SoxmIlgf2zM)
+Bienvenue sur mon portfolio !
 
-vCard is a fully responsive personal portfolio website, responsive for all devices, built using HTML, CSS, and JavaScript.
+Je suis étudiante ingénieure en systèmes d’information au CNAM (DICASI) en alternance à la Direction Générale des Finances Publiques, où j’évolue aujourd’hui en développement backend après deux années en administration de bases de données.
 
-## Demo
+*Qui suis-je ?*
 
-![vCard Desktop Demo](./website-demo-image/desktop.png "Desktop Demo")
-![vCard Mobile Demo](./website-demo-image/mobile.png "Mobile Demo")
+Ce qui me passionne dans l’informatique, c’est sa capacité à transformer des données brutes en solutions concrètes.
 
-## Prerequisites
+J’aime comprendre :
 
-Before you begin, ensure you have met the following requirements:
+comment les données circulent, comment les systèmes s’organisent, comment optimiser les performances, et comment concevoir des solutions utiles, robustes et évolutives.
 
-* [Git](https://git-scm.com/downloads "Download Git") must be installed on your operating system.
+Mon parcours en BUT Informatique – Parcours Administration, gestion et exploitation des données (UPEC) m’a permis d’explorer la data, les systèmes décisionnels, la gestion de projet et la mise en production.
+Aujourd’hui, je poursuis cette progression en approfondissant l’architecture des systèmes d’information et le développement backend.
 
-## Installing vCard
+*Pourquoi ce portfolio ?*
 
-To install **vCard**, follow these steps:
+Ce portfolio n’est pas seulement une vitrine de projets.
 
-Linux and macOS:
+C’est un espace où je partage mon parcours, mes apprentissages et mon évolution, à travers :
 
-```bash
-sudo git clone https://github.com/codewithsadee/vcard-personal-portfolio.git
-```
+mes expériences en alternance, mes projets universitaires, mes réflexions sur les compétences développées et les traces concrètes de mon travail.
 
-Windows:
+L’objectif est simple : proposer un format clair, structuré et interactif pour découvrir mon univers technique et ma manière de travailler.
 
-```bash
-git clone https://github.com/codewithsadee/vcard-personal-portfolio.git
-```
+Si vous êtes curieux de voir comment je conçois, structure et fais évoluer des solutions informatiques…
+je vous laisse explorer.
 
-## Contact
-
-If you want to contact me you can reach me at [Twitter](https://www.x.com/codewithsadee_).
-
-## License
-
-MIT
+*Contact* 
+Localisation : Île-de-France
+Mail :lena.ruhault@gmail.com
+LinkedIn : linkedin.com/in/léna-ruhault
+GitHub : github.com/lenaruhault
